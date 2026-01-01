@@ -1,0 +1,295 @@
+{
+  "metrics": {
+    "total_questions": 19,
+    "successful_retrievals": 19,
+    "hit_rate": 1.0,
+    "average_latency": 70.9513879198777
+  },
+  "results": [
+    {
+      "question": "What documents are required to apply for a California instruction permit?",
+      "answer": " To apply for a California instruction permit, the following documents are required: verified identity and residency documentation (including legal name, date of birth, California address), proof of Social Security number (unless exempt), and completion of a DMV-approved driver education program. However, it's important to note that the applicant must be at least 15\u00bd years old.",
+      "sources": [
+        "California Driver Licensing.txt",
+        "California Driver Licensing.txt",
+        "California Driver Licensing.txt"
+      ],
+      "contexts": [
+        " months unless accompanied by a licensed driver aged 25 or older.\n\n\nAll applicants must provide verified identity and residency documentation, including legal name, date of birth, California address, ",
+        "ame, date of birth, California address, and Social Security number unless exempt. The DMV requires a vision screening demonstrating at least 20/40 acuity with or without corrective lenses. A written k",
+        "bility and age thresholds before receiving a permit or license. The minimum age for an instruction permit is 15\u00bd, and the applicant must complete a DMV-approved driver education program. A provisional"
+      ],
+      "time": 62.08273434638977
+    },
+    {
+      "question": "What restrictions apply to minors during the first 12 months of holding a driver\u2019s license?",
+      "answer": " During the first 12 months of holding a driver's license, minors are prohibited from transporting passengers under 20 years old and driving between 11:00 p.m. and 5:00 a.m., unless accompanied by a licensed driver who is at least 25 years old. Additionally, the minor must have completed a DMV-approved driver education program and held a permit for at least six months before receiving the license.",
+      "sources": [
+        "California Driver Licensing.txt",
+        "California Driver Licensing.txt",
+        "California Driver Licensing.txt"
+      ],
+      "contexts": [
+        "s begin at 18. Provisional licensees are prohibited from transporting passengers under 20 years old or driving between 11:00 p.m. and 5:00 a.m. for the first 12 months unless accompanied by a licensed",
+        "bility and age thresholds before receiving a permit or license. The minimum age for an instruction permit is 15\u00bd, and the applicant must complete a DMV-approved driver education program. A provisional",
+        " driver education program. A provisional driver\u2019s license may be issued at 16, provided the applicant has held a permit for at least six months, completed 6 hours of professional behind-the-wheel trai"
+      ],
+      "time": 74.81055092811584
+    },
+    {
+      "question": "What equipment must a vehicle have in order to be used for the behind-the-wheel test?",
+      "answer": " A vehicle must have operational headlights, taillights, brake lights, turn signals, rearview mirrors, horn, speedometer, windshield wipers, seat belts, and must be maintained in safe working condition. Operating an unsafe or improperly equipped vehicle is prohibited under CVC \u00a7 24002.",
+      "sources": [
+        "Vehicle_Equipment_Standards.txt",
+        "Vehicle_Equipment_Standards.txt",
+        "Vehicle_Equipment_Standards.txt"
+      ],
+      "contexts": [
+        "02.\n\nRequired equipment includes operational headlights, taillights, brake\nlights, turn signals, rearview mirrors, horn, speedometer, windshield\nwipers, and seat belts. Headlamps must be used during d",
+        "and motorcycles. A\nvehicle must be maintained in safe working condition, and operation of\nan unsafe or improperly equipped vehicle is prohibited under CVC \u00a7\n24002.\n\nRequired equipment includes operati",
+        "Vehicle Equipment & Safety Standards (Approx. 300 Words)\n\nCalifornia\u2019s equipment and safety regulations ensure that all motor\nvehicles operating on public roads meet minimum performance and safety\nsta"
+      ],
+      "time": 77.56725883483887
+    },
+    {
+      "question": "Which driver-assistance technologies are not permitted during the driving test?",
+      "answer": " The context provided does not mention any specific driver-assistance technologies that are not permitted during the driving test. However, it is important to note that any technology or device that could potentially distract the driver from safely operating the vehicle might not be allowed during the driving test. This includes but is not limited to mobile phones, navigation systems not built into the vehicle, and certain types of entertainment systems. Always consult local traffic laws for specific details about permitted devices during a driving test.",
+      "sources": [
+        "California Driver Licensing.txt",
+        "Registration_and_Conduct.txt",
+        "Registration_and_Conduct.txt"
+      ],
+      "contexts": [
+        "require retesting for drivers with medical concerns, vision issues, or negligent-operator points. California traffic law mandates seat belt use, approved child restraints, insurance coverage, and adhe",
+        "ted limits and\noperate at speeds reasonable for conditions. Drivers must maintain lane\ndiscipline, use turn signals at least 100 feet before turning, and yield\nto pedestrians in both marked and unmark",
+        "drivers interact with the roadway\nenvironment, other motorists, pedestrians, and traffic control devices.\nCalifornia\u2019s speed laws require drivers to observe posted limits and\noperate at speeds reasona"
+      ],
+      "time": 96.34727954864502
+    },
+    {
+      "question": "When are headlights legally required to be used?",
+      "answer": " Headlights are legally required to be used during darkness or inclement weather when visibility is reduced to 1,000 feet or less.",
+      "sources": [
+        "Vehicle_Equipment_Standards.txt",
+        "Vehicle_Equipment_Standards.txt",
+        "Vehicle_Equipment_Standards.txt"
+      ],
+      "contexts": [
+        "s prohibited.\nSafety systems such as airbags, antilock brakes, and electronic\nstability controls must remain operational when originally equipped.\nCracked windshields, defective headlights, or missing",
+        "02.\n\nRequired equipment includes operational headlights, taillights, brake\nlights, turn signals, rearview mirrors, horn, speedometer, windshield\nwipers, and seat belts. Headlamps must be used during d",
+        "t belts. Headlamps must be used during darkness or\ninclement weather when visibility is reduced to 1,000 feet or less.\nBrake lights and turn signals must be visible from prescribed distances,\nand mirr"
+      ],
+      "time": 66.94824266433716
+    },
+    {
+      "question": "What steps should a driver take when their vehicle becomes disabled on the road?",
+      "answer": " A driver whose vehicle is disabled on the road should ensure they have proof of insurance within the vehicle at all times, as stated in the context. When the vehicle is disabled, they should move over to another lane or slow down if changing lanes is not safe when approaching stopped emergency or maintenance vehicles, following California's \"Move Over\" law. If it is safe to do so, they should pull over onto the shoulder of the road and turn on their hazard lights. It would be a good idea for them to call roadside assistance or local authorities for help in case they need assistance with the vehicle or need to ensure the safety of other road users.",
+      "sources": [
+        "Insurance_Rules.txt",
+        "Registration_and_Conduct.txt",
+        "Vehicle_Equipment_Standards.txt"
+      ],
+      "contexts": [
+        ".\nProof of insurance must be carried within the vehicle at all times and\npresented during traffic stops, collision investigations, and\nDMV-related inquiries.\n\nDrivers may satisfy financial responsibil",
+        " also yield to emergency vehicles displaying lights and\nsirens, and comply with California\u2019s \u201cMove Over\u201d law by changing lanes\nor slowing when approaching stopped emergency or maintenance vehicles.\nUs",
+        "a roadways are used by vehicles that meet consistent safety\nexpectations, reducing collision risk and mechanical failures.\n"
+      ],
+      "time": 89.53383493423462
+    },
+    {
+      "question": "Under what conditions is a U-turn allowed in California?",
+      "answer": " A U-turn is allowed in California under specific conditions as stated by the California Vehicle Code (CVC). According to CVC Section 22102, a driver may make a U-turn at an intersection or designated U-turn location if they meet certain criteria. These include having a clear view of oncoming traffic for at least 500 feet before making the turn, ensuring that no traffic, pedestrian, or bicycle is approaching so closely as to constitute an immediate hazard, and not turning from a designated \"no turn\" lane. It's essential to obey all traffic signs and signals when making a U-turn, and always prioritize safety. However, the text provided does not mention any details about emergency vehicles or the \"Move Over\" law in relation to U-turns.",
+      "sources": [
+        "Registration_and_Conduct.txt",
+        "Registration_and_Conduct.txt",
+        "California Driver Licensing.txt"
+      ],
+      "contexts": [
+        " also yield to emergency vehicles displaying lights and\nsirens, and comply with California\u2019s \u201cMove Over\u201d law by changing lanes\nor slowing when approaching stopped emergency or maintenance vehicles.\nUs",
+        "Vehicle Registration + Roadway Conduct Rules (Approx. 300 Words)\n\nCalifornia requires that all motor vehicles operated or parked on public\nroads be properly registered with the DMV pursuant to CVC \u00a7\u00a7 ",
+        "f traffic laws. A driving test is required to demonstrate safe vehicle operation, proper lane use, adherence to right-of-way rules, and hazard recognition.\n\n\nCalifornia enforces strict blood alcohol c"
+      ],
+      "time": 97.02384090423584
+    },
+    {
+      "question": "How should wheels be positioned when parking on a hill without a curb?",
+      "answer": " The given context does not provide information about how wheels should be positioned when parking on a hill without a curb. However, in general, when parking on a hill, one should follow these guidelines:\n\n1. If there is a curb: Turn the wheels toward the curb to help hold the car parallel to the road.\n2. If there is no curb: Turn the wheels away from the direction you are about to face. This will keep your car stable and prevent it from rolling.\n\nFor example, if you are parking on a hill facing downward, turn your wheels toward the upward direction of the hill. And if you are parking on a hill facing upward, turn your wheels toward the downward direction of the hill.",
+      "sources": [
+        "Registration_and_Conduct.txt",
+        "Vehicle_Equipment_Standards.txt",
+        "Registration_and_Conduct.txt"
+      ],
+      "contexts": [
+        "ted limits and\noperate at speeds reasonable for conditions. Drivers must maintain lane\ndiscipline, use turn signals at least 100 feet before turning, and yield\nto pedestrians in both marked and unmark",
+        "a roadways are used by vehicles that meet consistent safety\nexpectations, reducing collision risk and mechanical failures.\n",
+        "to pedestrians in both marked and unmarked crosswalks under CVC \u00a7 21950.\nFailure to yield may result in significant penalties and civil\nliability.\n\nDrivers must also yield to emergency vehicles displa"
+      ],
+      "time": 86.57547211647034
+    },
+    {
+      "question": "What are the legal blood-alcohol limits for different categories of drivers?",
+      "answer": " In California, the legal blood-alcohol limits are as follows:\n1. Adult drivers (21+): 0.08 percent\n2. Commercial drivers: 0.04 percent\n3. Drivers under 21 and DUI probationers: 0.01 percent\n4. Refusal to submit to a chemical test results in immediate administrative action.",
+      "sources": [
+        "California Driver Licensing.txt",
+        "California Driver Licensing.txt",
+        "California Driver Licensing.txt"
+      ],
+      "contexts": [
+        "lifornia enforces strict blood alcohol concentration (BAC) limits. Adult drivers (21+) are subject to a maximum BAC of 0.08 percent. Commercial drivers are limited to 0.04 percent. Drivers under 21 ma",
+        "f traffic laws. A driving test is required to demonstrate safe vehicle operation, proper lane use, adherence to right-of-way rules, and hazard recognition.\n\n\nCalifornia enforces strict blood alcohol c",
+        "ted to 0.04 percent. Drivers under 21 may not exceed 0.01 percent under zero-tolerance laws, and DUI probationers face the same limit. Refusal to submit to a chemical test results in immediate adminis"
+      ],
+      "time": 73.01708030700684
+    },
+    {
+      "question": "What must a driver do after a collision resulting in injury or over $1000 in damage?",
+      "answer": " A driver who is involved in a collision resulting in injury or over $1000 in damage should ensure they have proof of insurance, as failure to provide proof may result in penalties including fines, citation issuance, vehicle impoundment, and potential license suspension. Additionally, the driver may face civil liability for compensation, such as restitution orders or judgment collection actions.",
+      "sources": [
+        "Insurance_Rules.txt",
+        "Insurance_Rules.txt",
+        "Insurance_Rules.txt"
+      ],
+      "contexts": [
+        "nsured drivers involved in collisions may face civil\nliability, including restitution orders or judgment collection actions.\nInsurance companies use driver history\u2014including collisions, claims, and\ntr",
+        "person, $30,000 for multiple\npersons, and $5,000 for property damage. These minimums ensure\ncompensation for injuries and damages when another party is at fault.\nProof of insurance must be carried wit",
+        "rs penalties including\nfines, citation issuance, vehicle impoundment, and potential license\nsuspension under CVC \u00a7 16070. Additionally, drivers involved in\ncollisions without proof of insurance may be"
+      ],
+      "time": 71.28068208694458
+    },
+    {
+      "question": "What is the legal requirement for stopping at a STOP sign in California?",
+      "answer": " The legal requirement for stopping at a STOP sign in California is a complete cessation of movement at the limit line or before entering the intersection.",
+      "sources": [
+        "Road_Sign_Rules.txt",
+        "Road_Sign_Rules.txt",
+        "Road_Sign_Rules.txt"
+      ],
+      "contexts": [
+        " ENTER, ONE WAY, and SPEED\nLIMIT signs\u2014communicate mandatory rules and carry full legal force. STOP\nsigns require a complete cessation of movement at the limit line or\nbefore entering the intersection",
+        "California Road Sign Rules (Approx. 300 Words)\n\nCalifornia\u2019s regulatory framework governing road signs is established\nprimarily through the California Vehicle Code (CVC) and the California\nManual on U",
+        "ation and include freeway shields, street\nname signs, exit indicators, and distance markers. Although guide signs\ndo not generally impose legal obligations, inaccurate or unsafe\nresponses to them may "
+      ],
+      "time": 48.58772611618042
+    },
+    {
+      "question": "What are the minimum liability insurance coverage amounts required in California?",
+      "answer": " The minimum liability insurance coverage amounts required in California are $15,000 for bodily injury or death to one person, $30,000 for multiple persons, and $5,000 for property damage.",
+      "sources": [
+        "Insurance_Rules.txt",
+        "Insurance_Rules.txt",
+        "Insurance_Rules.txt"
+      ],
+      "contexts": [
+        "ity as outlined in CVC \u00a7 16020. The statutory\nminimum liability insurance coverage requires drivers to carry at least\n$15,000 for bodily injury or death to one person, $30,000 for multiple\npersons, an",
+        "person, $30,000 for multiple\npersons, and $5,000 for property damage. These minimums ensure\ncompensation for injuries and damages when another party is at fault.\nProof of insurance must be carried wit",
+        "ory\u2014including collisions, claims, and\ntraffic violations\u2014to determine premiums.\n\nInsurance obligations reinforce California\u2019s broader public safety\nobjectives by promoting financial accountability amo"
+      ],
+      "time": 55.80020713806152
+    },
+    {
+      "question": "What equipment is required for a vehicle to be legally operated on California roads?",
+      "answer": " A vehicle must meet minimum performance and safety standards according to California's Equipment and Safety Regulations. However, the specific details regarding the exact required equipment are not explicitly provided in the context. For more accurate information, one should refer to the California Vehicle Code (CVC) or official state resources.",
+      "sources": [
+        "Vehicle_Equipment_Standards.txt",
+        "California Driver Licensing.txt",
+        "California Driver Licensing.txt"
+      ],
+      "contexts": [
+        "Vehicle Equipment & Safety Standards (Approx. 300 Words)\n\nCalifornia\u2019s equipment and safety regulations ensure that all motor\nvehicles operating on public roads meet minimum performance and safety\nsta",
+        "\ufeffCalifornia Driver Licensing and Motor Vehicle Operation RequirementsThe State of California regulates driver licensing and vehicle operation through the California Vehicle Code (CVC) and the Departme",
+        "require retesting for drivers with medical concerns, vision issues, or negligent-operator points. California traffic law mandates seat belt use, approved child restraints, insurance coverage, and adhe"
+      ],
+      "time": 65.50559329986572
+    },
+    {
+      "question": "When must headlights be used according to California safety regulations?",
+      "answer": " According to California safety regulations, headlights must be used when driving during sunrise and sunset or during any other period of reduced visibility from twilight to dawn or at any other time when the windshield's visibility is not greater than 500 feet. Additionally, headlights must be used whenever a vehicle's windshield wipers are in use due to precipitation.",
+      "sources": [
+        "Vehicle_Equipment_Standards.txt",
+        "California Driver Licensing.txt",
+        "Registration_and_Conduct.txt"
+      ],
+      "contexts": [
+        "Vehicle Equipment & Safety Standards (Approx. 300 Words)\n\nCalifornia\u2019s equipment and safety regulations ensure that all motor\nvehicles operating on public roads meet minimum performance and safety\nsta",
+        "\ufeffCalifornia Driver Licensing and Motor Vehicle Operation RequirementsThe State of California regulates driver licensing and vehicle operation through the California Vehicle Code (CVC) and the Departme",
+        "drivers interact with the roadway\nenvironment, other motorists, pedestrians, and traffic control devices.\nCalifornia\u2019s speed laws require drivers to observe posted limits and\noperate at speeds reasona"
+      ],
+      "time": 45.443684101104736
+    },
+    {
+      "question": "What is required to register a vehicle in California?",
+      "answer": " To register a vehicle in California, the following requirements need to be met:\n1. The motor vehicle should be properly registered with the DMV (Department of Motor Vehicles).\n2. Applicants must provide verified identity and residency documentation, including legal name, date of birth, California address.\n3. The vehicle's registration is valid for 12 months unless accompanied by a licensed driver aged 25 or older. However, the exact process and specific documents required may vary, so it's recommended to check with the DMV for up-to-date information.",
+      "sources": [
+        "Registration_and_Conduct.txt",
+        "California Driver Licensing.txt",
+        "California Driver Licensing.txt"
+      ],
+      "contexts": [
+        "Vehicle Registration + Roadway Conduct Rules (Approx. 300 Words)\n\nCalifornia requires that all motor vehicles operated or parked on public\nroads be properly registered with the DMV pursuant to CVC \u00a7\u00a7 ",
+        "\ufeffCalifornia Driver Licensing and Motor Vehicle Operation RequirementsThe State of California regulates driver licensing and vehicle operation through the California Vehicle Code (CVC) and the Departme",
+        " months unless accompanied by a licensed driver aged 25 or older.\n\n\nAll applicants must provide verified identity and residency documentation, including legal name, date of birth, California address, "
+      ],
+      "time": 111.00468707084656
+    },
+    {
+      "question": "How far in advance must drivers signal before turning in California?",
+      "answer": " The context does not provide specific information about how far in advance drivers should signal before turning in California. It's important to note that different states may have varying laws regarding signaling before a turn, and it's always best to consult local driving regulations for accurate information. However, general safe driving practices suggest that drivers should signal at least 100 feet before making a turn.",
+      "sources": [
+        "Registration_and_Conduct.txt",
+        "California Driver Licensing.txt",
+        "Registration_and_Conduct.txt"
+      ],
+      "contexts": [
+        "drivers interact with the roadway\nenvironment, other motorists, pedestrians, and traffic control devices.\nCalifornia\u2019s speed laws require drivers to observe posted limits and\noperate at speeds reasona",
+        " months unless accompanied by a licensed driver aged 25 or older.\n\n\nAll applicants must provide verified identity and residency documentation, including legal name, date of birth, California address, ",
+        " also yield to emergency vehicles displaying lights and\nsirens, and comply with California\u2019s \u201cMove Over\u201d law by changing lanes\nor slowing when approaching stopped emergency or maintenance vehicles.\nUs"
+      ],
+      "time": 68.56200242042542
+    },
+    {
+      "question": "What are the penalties for failing to maintain valid insurance in California?",
+      "answer": " Failing to maintain valid insurance in California may result in administrative suspension of the driver's license, regardless of fault. This is based on the context provided.",
+      "sources": [
+        "Insurance_Rules.txt",
+        "Insurance_Rules.txt",
+        "Insurance_Rules.txt"
+      ],
+      "contexts": [
+        "isions without proof of insurance may be subjected to administrative\nsuspension regardless of fault.\n\nCalifornia also operates an electronic insurance verification system\nallowing the DMV and law enfo",
+        "ory\u2014including collisions, claims, and\ntraffic violations\u2014to determine premiums.\n\nInsurance obligations reinforce California\u2019s broader public safety\nobjectives by promoting financial accountability amo",
+        "Insurance & Financial Responsibility Requirements (Approx. 300 Words)\n\nCalifornia mandates that all motor vehicle operators maintain valid\nfinancial responsibility as outlined in CVC \u00a7 16020. The stat"
+      ],
+      "time": 48.40205931663513
+    },
+    {
+      "question": "What conditions may cause a driver to be liable for failing to heed a warning sign?",
+      "answer": " A driver may be liable for failing to heed a warning sign when they do not respond appropriately or safely to the sign, and this failure contributes to a collision. Additionally, ignoring warning signs related to road conditions, speed limits, or hazards can constitute negligent operation.",
+      "sources": [
+        "Road_Sign_Rules.txt",
+        "Road_Sign_Rules.txt",
+        "Registration_and_Conduct.txt"
+      ],
+      "contexts": [
+        "d other conditions. While not\nalways carrying direct penalties, failure to heed warning signs may\nconstitute negligent operation.\n\nGuide signs assist with navigation and include freeway shields, stree",
+        "ccurate or unsafe\nresponses to them may contribute to liability in collision\ninvestigations. Drivers are required to demonstrate comprehension of\nroad sign categories during DMV testing. Collectively,",
+        "to pedestrians in both marked and unmarked crosswalks under CVC \u00a7 21950.\nFailure to yield may result in significant penalties and civil\nliability.\n\nDrivers must also yield to emergency vehicles displa"
+      ],
+      "time": 53.1545889377594
+    },
+    {
+      "question": "What must drivers do when approaching stopped emergency vehicles under the Move Over law?",
+      "answer": " Drivers must change lanes if possible, or if unable to do so, they should slow down significantly when approaching stopped emergency or maintenance vehicles, according to California's \"Move Over\" law.",
+      "sources": [
+        "Registration_and_Conduct.txt",
+        "Road_Sign_Rules.txt",
+        "Road_Sign_Rules.txt"
+      ],
+      "contexts": [
+        " also yield to emergency vehicles displaying lights and\nsirens, and comply with California\u2019s \u201cMove Over\u201d law by changing lanes\nor slowing when approaching stopped emergency or maintenance vehicles.\nUs",
+        "ay laws and conditions. Strict\nadherence is essential to lawful driving and prevention of traffic\ncollisions.\n",
+        " ENTER, ONE WAY, and SPEED\nLIMIT signs\u2014communicate mandatory rules and carry full legal force. STOP\nsigns require a complete cessation of movement at the limit line or\nbefore entering the intersection"
+      ],
+      "time": 56.42884540557861
+    }
+  ]
+}

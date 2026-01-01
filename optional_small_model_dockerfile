@@ -10,7 +10,7 @@ RUN curl -fsSL https://ollama.com/install.sh | sh
 
 # Model store + choose ONE model
 ENV OLLAMA_MODELS=/models
-ENV OLLAMA_MODEL=gemma3:1b-it-qat
+ENV OLLAMA_MODEL=llama3.2:1b
 RUN mkdir -p "$OLLAMA_MODELS"
 
 # Pull model; clean caches in the SAME layer
